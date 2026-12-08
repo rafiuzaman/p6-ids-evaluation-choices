@@ -1,0 +1,9 @@
+SHA256 hash of H:\My Drive\Publish\Papers\vmshare\data\uq\fe6cb615d161452c_MOHANAD_A4706.zip:
+0e42c11dc9799a1e0851ff0b98c2ed1b47c56331a6eb99ba14c800cfe94d03ed
+CertUtil: -hashfile command completed successfully.
+SHA256 hash of H:\My Drive\Publish\Papers\vmshare\data\uq\b3427ed8ad063a09_MOHANAD_A4706.zip:
+ad6307995d08ff8825d0193d5a1cfa61cf3dc4c6f223962ba3762a7775b5dc24
+CertUtil: -hashfile command completed successfully.
+SHA256 hash of H:\My Drive\Publish\Papers\vmshare\data\uq\CICFlowMeter_out.csv:
+025a94239f29521e154be3a65d65268404d4c58600b66b94a4235eae87dbd8b5
+CertUtil: -hashfile command completed successfully.

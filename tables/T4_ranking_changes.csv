@@ -1,0 +1,28 @@
+dataset,contrast,metric,kendall_distance,tau_b,p_exact,rank_1,rank_2
+CICIDS2017,split record vs day (budget 20k),MCC,15.0,-0.429,0.2389,XGB > LGBM > RF > GB > DT > KNN > SVM,KNN > SVM > XGB > GB > DT > RF > LGBM
+CICIDS2017,split record vs day (budget 100k),MCC,16.0,-0.524,0.1361,LGBM > XGB > RF > DT > GB > KNN > SVM,KNN > SVM > DT > XGB > GB > LGBM > RF
+CICIDS2017,budget 20k vs 100k (record),MCC,2.0,0.81,0.0107,XGB > LGBM > RF > GB > DT > KNN > SVM,LGBM > XGB > RF > DT > GB > KNN > SVM
+CICIDS2017,budget 20k vs 100k (day),MCC,3.0,0.714,0.0302,KNN > SVM > XGB > GB > DT > RF > LGBM,KNN > SVM > DT > XGB > GB > LGBM > RF
+CICIDS2017,"metric MCC vs F1 (record, 20k)",-,0.0,1.0,0.0004,XGB > LGBM > RF > GB > DT > KNN > SVM,XGB > LGBM > RF > GB > DT > KNN > SVM
+CICIDS2017,"metric MCC vs ROC-AUC (record, 20k)",-,1.0,0.905,0.0028,XGB > LGBM > RF > GB > DT > KNN > SVM,XGB > LGBM > RF > GB > KNN > DT > SVM
+CICIDS2017,"metric MCC vs PR-AUC (record, 20k)",-,2.0,0.81,0.0107,XGB > LGBM > RF > GB > DT > KNN > SVM,LGBM > XGB > RF > GB > KNN > DT > SVM
+CICIDS2017,"metric MCC vs Recall at 1% FPR (record, 20k)",-,0.5,0.976,0.0008,XGB > LGBM > RF > GB > DT > KNN > SVM,LGBM > XGB > RF > GB > DT > KNN > SVM
+CICIDS2017,"metric MCC vs MCC at prevalence 0.5 (record, 20k)",-,1.0,0.905,0.0028,XGB > LGBM > RF > GB > DT > KNN > SVM,XGB > LGBM > RF > DT > GB > KNN > SVM
+NSL-KDD,split official vs pooled (budget 20k),MCC,11.0,-0.048,1.0,DT > GB > SVM > XGB > LGBM > KNN > RF,XGB > LGBM > RF > DT > GB > KNN > SVM
+NSL-KDD,split official vs pooled (budget 100k),MCC,8.0,0.238,0.5619,LGBM > XGB > GB > DT > SVM > RF > KNN,XGB > RF > LGBM > DT > KNN > GB > SVM
+NSL-KDD,budget 20k vs 100k (official),MCC,9.0,0.143,0.7726,DT > GB > SVM > XGB > LGBM > KNN > RF,LGBM > XGB > GB > DT > SVM > RF > KNN
+NSL-KDD,budget 20k vs 100k (pooled),MCC,2.0,0.81,0.0107,XGB > LGBM > RF > DT > GB > KNN > SVM,XGB > RF > LGBM > DT > KNN > GB > SVM
+NSL-KDD,"metric MCC vs F1 (official, 20k)",-,2.0,0.81,0.0107,DT > GB > SVM > XGB > LGBM > KNN > RF,DT > GB > XGB > LGBM > SVM > KNN > RF
+NSL-KDD,"metric MCC vs ROC-AUC (official, 20k)",-,16.0,-0.524,0.1361,DT > GB > SVM > XGB > LGBM > KNN > RF,RF > LGBM > XGB > GB > SVM > KNN > DT
+NSL-KDD,"metric MCC vs PR-AUC (official, 20k)",-,15.0,-0.429,0.2389,DT > GB > SVM > XGB > LGBM > KNN > RF,LGBM > RF > XGB > GB > SVM > KNN > DT
+NSL-KDD,"metric MCC vs Recall at 1% FPR (official, 20k)",-,14.0,-0.333,0.3813,DT > GB > SVM > XGB > LGBM > KNN > RF,RF > LGBM > XGB > GB > DT > SVM > KNN
+NSL-KDD,"metric MCC vs MCC at prevalence 0.5 (official, 20k)",-,1.0,0.905,0.0028,DT > GB > SVM > XGB > LGBM > KNN > RF,DT > SVM > GB > XGB > LGBM > KNN > RF
+UNSW-NB15,split official vs pooled (budget 20k),MCC,2.0,0.81,0.0107,LGBM > XGB > RF > DT > GB > KNN > SVM,LGBM > XGB > RF > GB > DT > SVM > KNN
+UNSW-NB15,split official vs pooled (budget 100k),MCC,4.0,0.619,0.069,LGBM > XGB > RF > DT > GB > KNN > SVM,RF > XGB > LGBM > DT > GB > SVM > KNN
+UNSW-NB15,budget 20k vs 100k (official),MCC,0.0,1.0,0.0004,LGBM > XGB > RF > DT > GB > KNN > SVM,LGBM > XGB > RF > DT > GB > KNN > SVM
+UNSW-NB15,budget 20k vs 100k (pooled),MCC,4.0,0.619,0.069,LGBM > XGB > RF > GB > DT > SVM > KNN,RF > XGB > LGBM > DT > GB > SVM > KNN
+UNSW-NB15,"metric MCC vs F1 (official, 20k)",-,0.0,1.0,0.0004,LGBM > XGB > RF > DT > GB > KNN > SVM,LGBM > XGB > RF > DT > GB > KNN > SVM
+UNSW-NB15,"metric MCC vs ROC-AUC (official, 20k)",-,4.0,0.619,0.069,LGBM > XGB > RF > DT > GB > KNN > SVM,LGBM > XGB > RF > GB > SVM > KNN > DT
+UNSW-NB15,"metric MCC vs PR-AUC (official, 20k)",-,5.0,0.524,0.1361,LGBM > XGB > RF > DT > GB > KNN > SVM,LGBM > XGB > GB > RF > SVM > KNN > DT
+UNSW-NB15,"metric MCC vs Recall at 1% FPR (official, 20k)",-,3.5,0.683,0.0437,LGBM > XGB > RF > DT > GB > KNN > SVM,LGBM > XGB > RF > GB > SVM > DT > KNN
+UNSW-NB15,"metric MCC vs MCC at prevalence 0.5 (official, 20k)",-,0.0,1.0,0.0004,LGBM > XGB > RF > DT > GB > KNN > SVM,LGBM > XGB > RF > DT > GB > KNN > SVM
